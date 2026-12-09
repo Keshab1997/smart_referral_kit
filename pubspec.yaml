@@ -1,0 +1,28 @@
+name: smart_referral_kit
+description: Offline-first invite codes, referral attribution and deep-link invite parsing for Flutter — pure string operations, zero network, no custom platform channels.
+version: 0.1.0
+homepage: https://github.com/Keshab1997/smart_referral_kit
+repository: https://github.com/Keshab1997/smart_referral_kit
+issue_tracker: https://github.com/Keshab1997/smart_referral_kit/issues
+topics:
+  - referral
+  - invite
+  - deeplink
+  - growth
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+  flutter: '>=3.19.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
